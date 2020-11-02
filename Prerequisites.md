@@ -1,0 +1,1 @@
+The post-processing of the scanned images relies upon Python 3. Installer guides for Python are available for [MacOS](https://www.python.org/downloads/mac-osx/), [Windows](https://www.python.org/downloads/windows/), and other [platforms](https://www.python.org/download/other/).
