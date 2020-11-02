@@ -1,1 +1,1 @@
-Welcome to the PySlabOCR wiki!
+The work that went into this repository got a huge lift from fellow collector [NGS428](https://forums.collectors.com/profile/NGS428) who authored the aptly titled "Graded Sports Card Scanning" guide publicly available [here](https://drive.google.com/file/d/1EumHbtWfBrWebafPHU4a18OgFVdzjffp/view). The contents of the wiki will likely look very familiar for those who read the guide above.
